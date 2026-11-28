@@ -16,4 +16,4 @@ GitHub uses these as organization defaults when a repository does not define its
 
 ## Organization profile
 
-The public profile is rendered from [`profile/README.md`](profile/README.md) when this repository is public. For a consistent appearance, use [the owl image](assets/argowei-owl.png) as the organization avatar, set the description to **Self-hosted network intelligence for homelabs**, and pin [argowei/argowei](https://github.com/argowei/argowei).
+The public profile is rendered from [`profile/README.md`](profile/README.md) when this repository is public. Use the [application repository's owl image](https://github.com/argowei/argowei/blob/main/docs/assets/argowei-owl.png) as the organization avatar, set the description to **Self-hosted network intelligence for homelabs**, and pin [argowei/argowei](https://github.com/argowei/argowei).
