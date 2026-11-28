@@ -15,7 +15,9 @@ organization profile and shared community guidance.
 ## Local checks
 
 - **Application.** Follow the [local development](https://github.com/argowei/argowei/blob/main/docs/TECHNICAL-REFERENCE.md#local-development)
-  and [backend check](https://github.com/argowei/argowei/blob/main/docs/TECHNICAL-REFERENCE.md#backend-checks) instructions.
+  and [backend check](https://github.com/argowei/argowei/blob/main/docs/TECHNICAL-REFERENCE.md#backend-checks)
+  instructions. The [frontend workflow](https://github.com/argowei/argowei/blob/main/.github/workflows/frontend.yml)
+  lists the dashboard formatting, lint, test, and build checks.
 - **Demo.** Follow the [demo build checks](https://github.com/argowei/argowei.github.io#develop-locally),
   which build and test the pinned application frontend with the simulator.
 - **Documentation.** Verify the links and preview the rendered Markdown.
@@ -27,8 +29,9 @@ visible dashboard changes. Call out effects on deployment, configuration,
 permissions, or data migrations.
 
 Make shared dashboard changes in the application. When a change affects the
-public demo, open a linked demo PR with the new source revision and any
-simulator changes. Merge the application PR before the demo PR.
+public demo, open a linked demo PR with any simulator changes. After the
+application PR merges, pin a commit reachable from application `main` in the
+demo PR and run its checks before merging.
 
 For claims about measurement or policy accuracy, include the input revision,
 configuration, commands, and limits needed to interpret and reproduce the
