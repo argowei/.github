@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/argowei/argowei"><img src="https://raw.githubusercontent.com/argowei/.github/main/assets/argowei-owl.png" alt="Argowei owl" width="170"></a>
+  <a href="https://github.com/argowei/argowei"><img src="https://raw.githubusercontent.com/argowei/argowei/main/docs/assets/argowei-owl.png" alt="Argowei owl" width="170"></a>
 </p>
 
 <h1 align="center">Argowei</h1>
