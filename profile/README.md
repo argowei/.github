@@ -1,29 +1,30 @@
 <p align="center">
-  <a href="https://github.com/argowei/argowei"><img src="../assets/argowei-owl.png" alt="Argowei owl" width="170"></a>
+  <a href="https://github.com/argowei/argowei"><img src="https://raw.githubusercontent.com/argowei/.github/main/assets/argowei-owl.png" alt="Argowei owl" width="170"></a>
 </p>
 
 <h1 align="center">Argowei</h1>
 
-<p align="center"><strong>See your network. Understand your devices. Notice what changes.</strong></p>
-
-<p align="center">Open-source, self-hosted network intelligence for homelabs and private infrastructure.</p>
+<p align="center">A self-hosted network inventory for homelabs and private infrastructure.</p>
 
 <p align="center">
-  <a href="https://github.com/argowei/argowei">Explore the project</a> ·
-  <a href="https://github.com/argowei/argowei#get-started">Get started</a> ·
-  <a href="https://github.com/argowei/argowei/issues">Issues</a>
+  <a href="https://github.com/argowei/argowei">Application</a> ·
+  <a href="https://argowei.github.io/">Interactive demo</a> ·
+  <a href="https://github.com/argowei/argowei/blob/main/docs/DEPLOYMENT.md">Deploy Argowei</a>
 </p>
 
----
+Argowei discovers devices on configured LAN interfaces and records presence,
+TCP port scans, and changes over time. The [application README](https://github.com/argowei/argowei#readme)
+describes the current capabilities. The [demo source](https://github.com/argowei/argowei.github.io)
+documents the synthetic data and browser-only simulation.
 
-### What Argowei does today
+### Evaluate presence inference
 
-| Discover | Understand | Respond |
-| --- | --- | --- |
-| Find devices on a configured local network and keep a persistent inventory. | Review names, presence history, device types, and changes over time. | Classify devices with groups and trust levels; acknowledge new-device alerts. |
-
-Argowei is at an early stage. Service analysis, richer network signals, and infrastructure-based policy enforcement are directions for future work, not current capabilities. The [repository README](https://github.com/argowei/argowei) explains the current behavior and limitations.
+The project publishes a [reproducible synthetic evaluation](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-EVALUATION.md)
+and a [protocol for collecting independently labeled lab traces](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-LAB.md).
+The published results characterize the policy under synthetic conditions.
 
 ### Join in
 
-Browse the [code and documentation](https://github.com/argowei/argowei), read the [contributing guide](../CONTRIBUTING.md), or [open an issue](https://github.com/argowei/argowei/issues/new/choose). Security concerns should follow the [security policy](../SECURITY.md).
+Read the [contributing guide](https://github.com/argowei/.github/blob/main/CONTRIBUTING.md)
+or browse the [application issue tracker](https://github.com/argowei/argowei/issues).
+Report security concerns through the [security policy](https://github.com/argowei/.github/blob/main/SECURITY.md).
