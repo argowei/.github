@@ -19,9 +19,12 @@ documents the synthetic data and browser-only simulation.
 
 ### Evaluate presence inference
 
-The project publishes a [reproducible synthetic evaluation](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-EVALUATION.md)
-and a [protocol for collecting independently labeled lab traces](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-LAB.md).
-The published results characterize the policy under synthetic conditions.
+The [synthetic evaluation](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-EVALUATION.md)
+characterizes the policy under controlled model assumptions. A
+[Docker bridge experiment](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-BRIDGE-LAB.md)
+replays measured ARP observations against independent virtual link states.
+See the [lab protocol](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-LAB.md)
+for collecting reference data in another environment.
 
 ### Join in
 
