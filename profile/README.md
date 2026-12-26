@@ -15,16 +15,16 @@ Argowei records devices, names and service changes on configured LAN interfaces.
 The Rust API stores collector observations in PostgreSQL. The Angular dashboard
 lets you inspect the evidence behind a device’s classification and presence.
 
-### Explore the dashboard
+## Explore the dashboard
 
 The [interactive demo](https://argowei.github.io/) runs entirely in your browser
 with [synthetic data](https://github.com/argowei/argowei.github.io). Open the
 [timeline](https://argowei.github.io/events) to investigate a port change on the
 build server, then compare the [inventory](https://argowei.github.io/devices)
-with the [server’s view of the network](https://argowei.github.io/topology).
+with the [Argowei server’s view of the network](https://argowei.github.io/topology).
 Reloading resets the demo.
 
-### Reproduce a result
+## Reproduce a result
 
 How long does it take to mark a device offline? In a
 [controlled bridge experiment](https://github.com/argowei/argowei/blob/main/docs/PRESENCE-BRIDGE-LAB.md),
